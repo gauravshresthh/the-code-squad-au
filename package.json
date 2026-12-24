@@ -13,9 +13,9 @@
     "@phosphor-icons/react": "^2.1.7",
     "emailjs-com": "^3.2.0",
     "framer-motion": "^12.5.0",
-    "next": "15.2.2",
+    "next": "15.5.31",
     "next-sitemap": "^4.2.3",
-    "nextjs-toast-notify": "^1.35.0",
+    "nextjs-toast-notify": "1.35.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-slick": "^0.30.3",
@@ -29,8 +29,16 @@
     "@types/react-dom": "^19",
     "@types/react-slick": "^0.23.13",
     "eslint": "^9",
-    "eslint-config-next": "15.2.2",
+    "eslint-config-next": "15.5.31",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.23"
+    },
+    "nextjs-toast-notify": {
+      "vite": "^6.4.6"
+    }
   }
 }
